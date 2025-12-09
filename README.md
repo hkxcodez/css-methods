@@ -1,1 +1,1 @@
-# css-methods
+Taking part in the CSS project by The Odin Project. 
